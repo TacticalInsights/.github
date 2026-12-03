@@ -12,4 +12,4 @@ A free course that teaches machine learning with this season's real league data.
 
 ## Follow
 
-[YouTube](https://www.youtube.com/@TacticalInsightsHQ) · [Instagram](https://www.instagram.com/tacticalinsightshq) · [X](https://x.com/TacInsightsHQ)
+[YouTube](https://www.youtube.com/@TacticalInsightsHQ) · [Instagram](https://www.instagram.com/tacticalinsightshq) · [TikTok](https://www.tiktok.com/@tacticalinsights) · [X](https://x.com/TacInsightsHQ)
