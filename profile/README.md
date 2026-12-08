@@ -8,7 +8,7 @@ A free course that teaches machine learning with this season's real league data.
 
 - 📖 **Read:** [tactical-insights.com/machine-learning](https://tactical-insights.com/machine-learning)
 - 💻 **Run the code:** [football-ml](https://github.com/TacticalInsights/football-ml), one notebook per chapter, ready for Colab. Python 3 only, no installs.
-- ▶️ **Watch:** [the YouTube playlist](https://www.youtube.com/playlist?list=PLHyWSKLMiHn8)
+- ▶️ **Watch:** [the YouTube playlist](https://www.youtube.com/playlist?list=PLQfdrun9Ixwg)
 
 ## Follow
 
